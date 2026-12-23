@@ -28,6 +28,7 @@
   /* === Header : barre unique propre (fix troncature nav) === */
   header nav.wrap{gap:22px;height:64px;max-width:1240px;margin:0 auto;padding:0 28px;flex-wrap:nowrap}
   header .brand{flex:0 0 auto;white-space:nowrap}
+  header .brand img{height:34px;width:auto;display:block}
   header .navlinks{display:flex;align-items:center;flex:1 1 auto;justify-content:flex-end;gap:clamp(10px,1.2vw,18px);flex-wrap:nowrap;min-width:0;overflow-x:auto;scrollbar-width:none}
   header .navlinks::-webkit-scrollbar{display:none}
   header .navlinks a{flex:0 0 auto;font-size:14px}

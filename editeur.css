@@ -1,8 +1,8 @@
 
   @property --a{syntax:'<angle>';inherits:false;initial-value:0deg}
   :root{
-    --bg:#070C1C; --bg2:#050811; --surface:#101B38; --surface2:#16244A; --line:#293a63;
-    --indigo:#6366F1; --violet:#8B5CF6; --cyan:#22D3EE; --purple:#C026D3; --pink:#F472B6;
+    --bg:#0F172A; --bg2:#0B1120; --surface:#101B38; --surface2:#16244A; --line:#293a63;
+    --indigo:#4F46E5; --violet:#8B5CF6; --cyan:#06B6D4; --purple:#C026D3; --pink:#F472B6;
     --text:#EEF2FF; --muted:#A6B6D9; --faint:#7487B0;
     --display:Georgia,'Times New Roman',serif;
     --body:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
@@ -115,7 +115,7 @@
   h2.big{font-size:clamp(28px,4vw,44px)}
   .sec-head p{margin-top:14px;color:var(--muted);font-size:17px}
 
-  .axe{position:relative;overflow:hidden;padding:72px 0;color:#fff;background:linear-gradient(120deg,#4F46E5,#22D3EE,#C026D3,#4F46E5);background-size:300% 300%;animation:grad 13s ease infinite}
+  .axe{position:relative;overflow:hidden;padding:72px 0;color:#fff;background:linear-gradient(120deg,#4F46E5,#06B6D4,#C026D3,#4F46E5);background-size:300% 300%;animation:grad 13s ease infinite}
   @keyframes grad{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
   .axe .k{font-family:var(--mono);font-size:12.5px;letter-spacing:3px;text-transform:uppercase;opacity:.95;margin-bottom:14px}
   .axe h2{font-size:clamp(28px,4.4vw,46px);max-width:20ch;color:#fff;text-shadow:0 2px 20px rgba(0,0,0,.25)}
@@ -168,7 +168,7 @@
   .yes{color:#34d399}.mid{color:#fbbf24}.no{color:#f87171}
   .ctable tr:last-child td{border-bottom:none}
 
-  .final-box{position:relative;overflow:hidden;border-radius:24px;padding:64px 40px;text-align:center;background:linear-gradient(120deg,#4F46E5,#22D3EE,#C026D3,#4F46E5);background-size:300% 300%;animation:grad 13s ease infinite}
+  .final-box{position:relative;overflow:hidden;border-radius:24px;padding:64px 40px;text-align:center;background:linear-gradient(120deg,#4F46E5,#06B6D4,#C026D3,#4F46E5);background-size:300% 300%;animation:grad 13s ease infinite}
   .final-box h2{color:#fff;font-size:clamp(26px,3.6vw,38px);margin-bottom:14px;text-shadow:0 2px 20px rgba(0,0,0,.25)}
   .final-box p{color:rgba(255,255,255,.95);max-width:46ch;margin:0 auto 28px;font-size:17px}
   .final-box .btn-primary{background:#fff;color:var(--indigo);animation:none}
@@ -244,6 +244,9 @@
   .prod .chip{font-size:13px;color:var(--text);background:#0e1a38;border:1px solid var(--line);border-radius:999px;padding:7px 13px;transition:border-color .2s,color .2s}
   .prod .chip:hover{border-color:var(--cyan);color:#fff}
   .prod .chip.lead{background:var(--grad);border-color:transparent;color:#fff}
+  .prod.cg .badge,.resacard.cg .badge{color:#4F46E5}
+  .prod.lu .badge,.resacard.lu .badge{color:#10B981}
+  .resacard.lu.lead .resabtn.first{background:linear-gradient(120deg,#10B981,#34D399);border-color:transparent;color:#fff}
   .mailcards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
   .mailcard{display:block;padding:24px}
   .mailcard .role{font-size:13px;color:var(--faint)}

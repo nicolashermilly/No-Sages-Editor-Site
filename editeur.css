@@ -4,9 +4,9 @@
     --bg:#0F172A; --bg2:#0B1120; --surface:#101B38; --surface2:#16244A; --line:#293a63;
     --indigo:#4F46E5; --violet:#8B5CF6; --cyan:#06B6D4; --purple:#C026D3; --pink:#F472B6;
     --text:#EEF2FF; --muted:#A6B6D9; --faint:#7487B0;
-    --display:Georgia,'Times New Roman',serif;
-    --body:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
-    --mono:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;
+    --display:'Space Grotesk',system-ui,sans-serif;
+    --body:'Inter',system-ui,sans-serif;
+    --mono:'JetBrains Mono',ui-monospace,monospace;
     --grad:linear-gradient(120deg,var(--indigo),var(--cyan));
   }
   *{box-sizing:border-box;margin:0;padding:0}
